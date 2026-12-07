@@ -1,24 +1,65 @@
-# New Project
+# TypeScript To-Do App
 
-> ✨ Bootstrapped with Create Snowpack App (CSA).
+![TypeScript](https://img.shields.io/badge/TypeScript-4-3178C6)
+![Snowpack](https://img.shields.io/badge/build-Snowpack-2E5E82)
+![No framework](https://img.shields.io/badge/framework-none-lightgrey)
 
-## Available Scripts
+A small, dependency-light to-do app written in **TypeScript** and bundled with
+**Snowpack**. Tasks persist in `localStorage`, and completing a task triggers a confetti
+animation.
 
-### npm start
+---
 
-Runs the app in the development mode.
-Open http://localhost:8080 to view it in the browser.
+## Features
 
-The page will reload if you make edits.
-You will also see any lint errors in the console.
+- Add, complete, and delete tasks.
+- Persist tasks in `localStorage`.
+- Unique IDs with `uuid`.
+- Confetti celebration with `canvas-confetti` when a task is completed.
+- Typed DOM helpers and strict TypeScript config.
+- Prettier formatting and lint scripts.
 
-### npm run build
+## Tech stack
 
-Builds a static copy of your site to the `build/` folder.
-Your app is ready to be deployed!
+- TypeScript 4
+- Snowpack 3
+- `uuid`, `canvas-confetti`
+- Plain HTML/CSS
 
-**For the best production performance:** Add a build bundler plugin like [@snowpack/plugin-webpack](https://github.com/snowpackjs/snowpack/tree/main/plugins/plugin-webpack) or [snowpack-plugin-rollup-bundle](https://github.com/ParamagicDev/snowpack-plugin-rollup-bundle) to your `snowpack.config.mjs` config file.
+## Run it
 
-### Q: What about Eject?
+```bash
+npm install
+npm start          # http://localhost:8080
+npm run build      # static build in build/
+```
 
-No eject needed! Snowpack guarantees zero lock-in, and CSA strives for the same.
+Other scripts:
+
+```bash
+npm run lint       # prettier --check
+npm run format     # prettier --write
+```
+
+## Project structure
+
+```
+.
+├── public/index.html
+├── src/index.ts          # app logic + rendering
+├── snowpack.config.mjs
+├── tsconfig.json
+└── types/static.d.ts
+```
+
+## Notes
+
+- Snowpack is no longer actively maintained; the app is intentionally framework-free
+  and can be migrated to Vite with little effort.
+- State is local to the browser; there is no backend.
+
+## Author
+
+**Rohini Koli**
+
+- GitHub: [@Rohini341999](https://github.com/Rohini341999)
